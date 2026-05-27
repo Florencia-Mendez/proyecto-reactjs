@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nombre": "Samsung Galaxy Z Fold 7",
+        "precio": 1900,
+        "stock": 22,
+        "imagen": "/images/celular.png"
+    },
+    {
+        "id": 2,
+        "nombre": "Galaxy Watch8",
+        "precio": 380,
+        "stock": 2,
+        "imagen": "/images/reloj.webp"
+    },
+    {
+        "id": 3,
+        "nombre": "Galaxy Book4",
+        "precio": 750,
+        "stock": 17,
+        "imagen": "/images/notebook.jpg"
+    }
+]
